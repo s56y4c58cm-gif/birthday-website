@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Nana.com</title>
+  
+  <!-- リセットCSS 読み込み -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/destyle.css@3.0.2/destyle.css">
+  
+  <!-- style.css 読み込み -->
+  <link rel="stylesheet" href="./css/style.css">
+  
+  <!-- Google Fonts 読み込み -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+
+</head>
+  
+<body>
+  
+  <header>
+    <div class="container">
+        <div class="row">
+            <a href="./"class="logo">Nana.com</a>
+            <ul>
+                <li><a href="">About</a></li>
+                <li><a href="">News</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+  </header>
+  
+  <main>
+    <section class="section1">
+      <div class="container">
+        <p class="heading">memorise for you</p>
+        <h1>5/23で23歳の妹へ<br>お誕生日おめでとう！</h1>
+        <p class="text">Congratulations on your birthday have a wonderful day</p> 
+               
+               <button onclick="document.getElementById('video') .play()">
+               動画を再生</button>
+              
+               <br><br>
+               <video id="video"
+                width="500" controls>
+                <source src="images/happy birthday yu movie.mp4" type="video/mp4">
+              </video>
+              
+      </div>
+      <div class="filter"></div>
+    </section>
+
+    <section class="section2">
+      <div class="container">
+        <div class="row">
+          <div class="col">
+              <img src="images/IMG_3700icon.jpg" class="icon">
+            <style>
+              .icon {
+                width: 200px;
+                height: 200px;
+                border-radius: 50%;
+                object-fit: cover;
+                border: 3px solid white;
+              }
+            </style>
+             
+             <audio id="bgm" src="images/white_records-happy-birthday-to-you-background-music-for-the-holiday-piano-version-316324.mp3" ></audio>
+
+  <script>
+    const bgm = document.getElementById("bgm");
+
+    let played = false;
+
+    window.addEventListener("scroll", () => {
+
+      // 現在のスクロール位置
+      const scrollY = window.scrollY;
+
+      // 500px超えたら再生
+      if (scrollY > 500 && !played) {
+
+        bgm.volume = 0.3;
+
+        bgm.play();
+
+        played = true;
+      }
+
+    });
+  </script>
+
+            <h2>23歳のゆうプロフィール</h2>
+            <hr>
+            <p class="text">
+            
+              松本ゆう（23歳）
+              <br><br>
+              <li>2003年5月23日生まれ</li>
+              <li>小学校、中学校とバスケでキャプテンを任される</li>
+              <li>成績優秀、めちゃ努力家の真面目さん</li>
+              <li>姉妹愛が強く、一緒にバスケをしてたらもう幸せ人間</li>
+              <li>一度拗ねるとちょっとめんどくさいw</li>
+              <li>誰よりもライト🐶のことを思ってる（ちょっと心配）</li>
+              <li>勝手に考えて沈んでる</li>
+              <li>洗濯も掃除もできて割と、一人暮らし心配ない</li>
+              <li>英語の勉強をずっっっっとしてる。え？海外行くの？👀</li>
+              <li>どんな時でも常に心に優しさを持つ可愛い末っ子</li>
+            </p>
+      
+          </div>
+           <div class="col">
+            <img src="images/IMG_3702.icon.jpg" class="icon">
+            <style>
+               .icon {
+                width: 200px;
+                height: 200px;
+                border-radius: 50%;
+                object-fit: cover;
+                border: 3px solid white;  
+               }
+                
+            </style>
+            
+            <h2>優へのメッセージ❤️</h2>
+            <hr>
+            <p class="text">
+              ななの大好きな妹、ゆうへ！！
+お誕生日おめでとう！いや、とうとう、23だっけ？？だよね。
+社会人一年目だけど、どうよ？って言いながらも家でたくさん聴いてるからいいやw。
+正直、ちょっっとだけ驚いてることはあって、まさかのゆうが優等生、努力家なの知ってたけど。
+そしてまさかの入社早々に恋してるなんて？！ってあのユウが？？まあそれは置いといてw
+本当にまずはおめでとう。そして色々と助けてくれてありがとう。感謝はなながやりたいこと見つかってから！とか
+言われそうだから、今回はこの文面通して伝えさせてね。もうあれこれ言うのやめよと思うけど、一つだけ、どうか
+これだけは、すごく伝えたい。（ブーメランで返すけど）自分がやりたいと思ったこと、行ってみたいと思ったこと、
+そういった〜したいにもう少し自信を持ってやってほしい！これは私の推測だけど別にゆう自身がしたいと思ったり
+こうありたいと思った姿は、ゆうが大事にしていたりすることが多いと思うのね、だから、ゆうの好きなように、
+仕事ひとつにしても、あり方ひとつにしても自信を持ってね！やっぱりちょっと寂しいから時々ご飯とか行こうね？
+（ななも就職してからだけど！！）長くなったけど、改めてゆう！お誕生日おめでとう！今年もゆうが楽しいと思える
+一年になりますように
+<br><br>
+ななより
+  </p>
+
+          </div>
+     
+
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <footer>© Nana.com Inc.</footer>
+  
+</body>
+
+</html>
